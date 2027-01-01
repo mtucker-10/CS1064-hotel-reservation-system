@@ -1,6 +1,6 @@
 # Python Hotel Reservation System
 
-This repository contains three Python projects developed for CS 1064 at Virginia Tech during Spring 2026. Each project builds upon the previous one, progressively developing a command-line hotel reservation system.
+This repository contains three Python projects developed for CS 1064 at Virginia Tech during Fall 2026. Each project builds upon the previous one, progressively developing a command-line hotel reservation system.
 
 ## [Project 1 – Basic Reservation System](Project_1)
 
